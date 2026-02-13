@@ -1,7 +1,7 @@
 ## Description
-SAT0RU is a cursed technique visualizer based on the popular anime series, Jujutsu Kaisen 呪術廻戦. It combines the mediapipe library with three.js to recreate cursed techniques from Jujutsu Kaisen. Powered by Gemini 3.
+SAT0RU is a cursed technique visualizer based on the popular anime series, Jujutsu Kaisen .It combines the mediapipe library with three.js to recreate cursed techniques from Jujutsu Kaisen.
 
-![Demo GIF](https://github.com/user-attachments/assets/8ad2b871-02c0-4b97-95f3-34682e745be0)
+**Developed by:** [Sushant Gajbhiye](https://github.com/sushant23-git) Using google Gemini 3
 
 ## Features
 
@@ -28,7 +28,7 @@ You need a modern web browser (Chrome, Edge, Firefox) and a webcam.
 ### Installation
 1.  **Clone the repo**
     ```bash
-    git clone [https://github.com/reinesana/SAT0RU.git](https://github.com/reinesana/SAT0RU.git)
+    git clone https://github.com/sushant23-git/SAT0RU.git
     cd SAT0RU
     ```
 
