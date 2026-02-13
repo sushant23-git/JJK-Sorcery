@@ -1,5 +1,5 @@
 ## Description
-SAT0RU is a cursed technique visualizer based on the popular anime series, Jujutsu Kaisen .It combines the mediapipe library with three.js to recreate cursed techniques from Jujutsu Kaisen.
+JJK Sorcery is a cursed technique visualizer based on the popular anime series, Jujutsu Kaisen .It combines the mediapipe library with three.js to recreate cursed techniques from Jujutsu Kaisen.
 
 **Developed by:** [Sushant Gajbhiye](https://github.com/sushant23-git) Using google Gemini 3
 
@@ -28,8 +28,8 @@ You need a modern web browser (Chrome, Edge, Firefox) and a webcam.
 ### Installation
 1.  **Clone the repo**
     ```bash
-    git clone https://github.com/sushant23-git/SAT0RU.git
-    cd SAT0RU
+    git clone https://github.com/sushant23-git/JJK-Sorcery.git
+    cd JJK-Sorcery
     ```
 
 2.  **Run the project**
